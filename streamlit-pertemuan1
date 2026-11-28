@@ -1,0 +1,6 @@
+# Minta masukan baris jumlah baris dari pengguna 
+jumlah_baris = int(input("Masukan jumlah baris: "))
+
+#Perulangan untuk membuat baris ke-1 hingga baris ke-N
+for i in range(1, jumlah_baris + 1):
+    # Mengalikan string-
